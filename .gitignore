@@ -1,0 +1,9 @@
+# Archivos originales con nombres de descarga
+*\ (1).*
+*\ (2).*
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
